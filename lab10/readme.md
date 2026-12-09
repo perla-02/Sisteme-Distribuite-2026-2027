@@ -71,13 +71,13 @@ Valorile finale ale tuturor nodurilor, cu 4 zecimale.
 Pentru exercițiul 1:
 
 ```bash
-go run exercise1.go
+go run ex1.go
 ```
 
 Pentru exercițiul 2:
 
 ```bash
-go run exercise2.go
+go run ex2.go
 ```
 
 ## Autor
